@@ -8,12 +8,12 @@ export const videos = {
   // Video de bienvenida que arranca solo al entrar a la página
   luis: {
     src: '/videos/luis_ortiz_bienvenida.mp4',
-    poster: '/assets/luis_ortiz_poster.jpg',
+    poster: null,
   },
   // Plataforma legislativa: dos videos (se activan con clic)
   willian: {
     src: '/videos/willian_mendez_mensaje.mp4',
-    poster: '/assets/willian_video_poster.jpg',
+    poster: null,
     name: 'Lic. Willian Méndez',
     role: 'Candidato a Diputado Propietario',
     party: 'PDC',

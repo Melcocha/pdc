@@ -166,23 +166,15 @@
   border-radius: 12px;
 }
 
-/* El video original es muy ancho (Luis queda pequeño): se recorta hacia él para que se vea grande */
-.welcome-video-wrap .cv-video,
-.welcome-video-wrap .cv-poster {
-  object-position: 33% 100%;
-  transform: scale(1.38);
-  transform-origin: 33% 100%;
+/* Video vertical (formato celular): se limita el ancho para que no quede demasiado alto */
+.welcome-video-wrap {
+  max-width: 380px;
+  margin-inline: auto;
 }
 
 @media (max-width: 680px) {
-  /* En el celular el cuadro es cuadrado y Luis llena casi todo el ancho */
-  .welcome-video-wrap .cv-frame {
-    aspect-ratio: 1 / 1 !important;
-  }
-
-  .welcome-video-wrap .cv-video,
-  .welcome-video-wrap .cv-poster {
-    transform: scale(1.55);
+  .welcome-video-wrap {
+    max-width: 320px;
   }
 }
 

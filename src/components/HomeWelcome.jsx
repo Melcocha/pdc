@@ -49,7 +49,7 @@ export default function HomeWelcome() {
                 src={videos.luis.src}
                 poster={videos.luis.poster}
                 autoStart
-                ratio="4 / 3"
+                ratio="9 / 16"
                 label="Mensaje de bienvenida de Luis Ortiz, candidato a alcalde"
               />
               <div className="welcome-video-tag">
