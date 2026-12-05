@@ -85,7 +85,7 @@ export const socialNetworks = [
 ];
 
 // URL que codifica el código QR. Si se deja vacío usa el dominio donde esté publicada la página.
-export const qrTargetUrl = '';
+export const qrTargetUrl = 'https://pdclaunion.com';
 
 // ---- Perfil de Luis Ortiz (tomado de su hoja de vida) ---------------
 // Nota: se omiten a propósito dirección, teléfono personal, correo y militancia previa.
